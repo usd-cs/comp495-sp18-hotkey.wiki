@@ -1,0 +1,1 @@
+Payton Dwight is an energetic and passionate computer scientist studying at the University of San Diego. He is currently working on a competitive multiplayer video game. He is skilled in Java, C#, C, and Python. Payton is experienced working with Unity and Android Studio. He is obsessive about quality and user experience. He loves working out and music.
